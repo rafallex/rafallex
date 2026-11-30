@@ -1,41 +1,34 @@
 # Hi, I'm Rafael
 
-M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (Sep 2024 – Jun 2027), building on a B.Sc. in **Data Science** from NOVA IMS (Lisbon) and an Erasmus semester at Lund University. I work on **computer vision and deep learning**. My research experience includes multimodal perception at **Furhat Robotics** (Stockholm). My M.Sc. thesis at **AI Sweden** focuses on self-supervised learning from driving video. Portuguese, based in Stockholm.
+M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (Sep 2024 – Jun 2027), building on a B.Sc. in **Data Science** from NOVA IMS (Lisbon) and an Erasmus semester at Lund University. I work on **computer vision and deep learning**. Portuguese, based in Stockholm.
 
-## What I've been working on
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rafael--alexandre--proenca-0A66C2?style=flat)](https://linkedin.com/in/rafael-alexandre-proenca)
+[![Email](https://img.shields.io/badge/Email-rafaeltproenca%40gmail.com-555555?style=flat&logo=gmail&logoColor=white)](mailto:rafaeltproenca@gmail.com)
 
-**Computer vision & medical imaging**
+## Research
 
-- **Semi-supervised distillation for multimodal cancer-cell classification** — on a hard, patient-disjoint 12-patient Kaggle benchmark, I grew the effective training set with hard pseudo-labels (Lee 2013) then soft-target knowledge distillation (Hinton 2015) on a dual EfficientNet-B0 with AdaBN — the change that mattered more than scaling the network. Full LaTeX methodology write-up and an honest failure analysis. → [multimodal-microscopy-distillation](https://github.com/rafallex/multimodal-microscopy-distillation)
-- **Radiology reference-segmentation platform** — team project (1MD036) building a tool for managing and reviewing reference segmentations of medical images; I'm building the front end as a 3D Slicer module connected to the team's FastAPI backend and PostgreSQL database.
-- **Vision Transformers for emotion recognition** — fine-tuned ViT-Base on RAF-DB for facial-emotion recognition, feeding the dialogue layer of a Furhat social-robot tutor (group project). → [furhat-emotion-tutor](https://github.com/rafallex/furhat-emotion-tutor)
-- **Classical image analysis from the toolbox up** — hand-written histogram operations, Otsu and iterative thresholding, colour segmentation, spatial filtering, multispectral Landsat imagery, and rigid image registration (intensity- and feature-based) in MATLAB. → [classical-image-analysis](https://github.com/rafallex/classical-image-analysis)
+- **Research intern at Furhat Robotics**, Stockholm (Jun – Dec 2026). I work on attention and engagement estimation from the robot's egocentric multimodal recordings, from data collection and annotation to model training, and built annotation tooling around a BoT-SORT-ReID / YOLOX tracking pipeline.
+- **M.Sc. thesis at AI Sweden**, Gothenburg, hybrid (Jan – Jun 2027). *Closing the Loop: Health-Driven Frame Selection for Self-Supervised Driving Video.* Cars record more camera frames than they can store, so a self-supervised model that keeps learning from them has to choose which frames to keep. The thesis asks whether label-free health signals from the model can steer that choice, and whether the loop stays stable, on BDD100K driving video. It is part of AI Sweden's project [Continuous, Active Federated Learning for Data Streams](https://aidotse.github.io/cafl4ds/).
 
-**Machine learning & statistics**
+## Selected projects
 
-- **Time-to-detection in microfluidic bacterial growth** — benchmarking Gaussian processes, changepoint detection, bootstrap, HMMs, and functional data analysis to find the earliest reliable call that an antibiotic is working. → [bacterial-growth-detection](https://github.com/rafallex/bacterial-growth-detection)
-- **Markov processes, checked by simulation** — notebooks that put simulated numbers next to the theory for mixing times, Pólya recurrence of random walks and iterated function systems, plus a group project modelling the secretary problem as an absorbing Markov chain, with a written report. → [markov-processes-simulations](https://github.com/rafallex/markov-processes-simulations)
-- **Gradient-boosted pass-danger model** — flags passes likely to create a shot from StatsBomb event data and ranks passers across five leagues, with pitch-control and circular-statistics run analysis. → [football-pass-danger-model](https://github.com/rafallex/football-pass-danger-model)
-- **Deep learning from scratch** — a NumPy-only fully-connected network with hand-written backprop, then a PyTorch progression to a residual CNN on MNIST. → [mnist-from-scratch-to-resnet](https://github.com/rafallex/mnist-from-scratch-to-resnet)
+- **[Multimodal cancer-cell classification](https://github.com/rafallex/multimodal-microscopy-distillation)** — course project (1MD042). Classifying oral cells as malignant or benign from paired brightfield and fluorescence microscopy, in a Kaggle competition where the test patients never appear in training. I used a dual-branch EfficientNet-B0 with AdaBN. What worked best was adding the unlabelled test cells to training, first as hard pseudo-labels and then as soft targets from a teacher model. The repo has a LaTeX write-up and a log of every version, including the ones that did not work.
+- **[Emotion-aware Furhat tutor](https://github.com/rafallex/furhat-emotion-tutor)** — group project (1MD032). A Furhat robot acts as a study tutor and adapts its tone and gestures to the student's facial expression. My part was the vision side. I fine-tuned a ViT-Base on RAF-DB for four emotion classes, first training only the classification head and then the whole network, and built the FastAPI service that connects the emotion model to the robot's Gemini dialogue.
+- **[Furhat robot for student wellbeing check-ins](https://github.com/rafallex/HRI_Furhat)** — group HRI study (1MD043). We tested whether students perceive an empathetic robot differently from a neutral one during a short wellbeing check-in (between-subjects, 23 students, RoPE and Godspeed scales). I helped with the experimental design, the analysis and the report, and added a Gemini backend to the robot's dialogue system.
+- **Radiology reference-segmentation tool** — team project (1MD036, ongoing) for the Radiological Image Analysis group at Uppsala University. I'm building the front end, a 3D Slicer module where users load images, run the project's segmentation models and correct the proposals. It talks to the team's FastAPI backend (private team repository).
 
-**LLMs, multimodal & human–robot interaction**
+## Other course projects
 
-- **Furhat social robot for student mental-health check-ins** — a group HRI study (1MD043) testing whether empathetic vs. neutral robot behaviour changes how students perceive a wellbeing check-in (between-subjects, *n* = 23, RoPE + Godspeed scales); I contributed to the experimental design and analysis and added a Gemini LLM backend. → [HRI_Furhat](https://github.com/rafallex/HRI_Furhat)
-- **Multimodal mushroom-ID chatbot** — a Gradio app that reads a photo, extracts a strict-JSON description, and answers as a mycology assistant with a safety guard against foraging advice; runs on Google Gemini or a Hugging Face pipeline (Llama 3.1 + BLIP captioning). → [mushroom-id-chatbot](https://github.com/rafallex/mushroom-id-chatbot)
-- **LoRA fine-tuning of Qwen3-0.6B** — a small-LLM SFT experiment on a BeautifulSoup-scraped corpus, with a Gradio base-vs-fine-tuned comparison. → [greek-mythology-chatbot](https://github.com/rafallex/greek-mythology-chatbot)
+- **[Time-to-detection of antibiotic effect](https://github.com/rafallex/bacterial-growth-detection)** (1MD048) — compared Gaussian processes, changepoint detection, bootstrap, hidden Markov models and functional data analysis for how soon antibiotic-treated bacteria can be told apart from untreated ones in microfluidic time-lapse data.
+- **[Markov processes, checked by simulation](https://github.com/rafallex/markov-processes-simulations)** (1MS012) — notebooks comparing simulations with theory for the mixing time of a card shuffle and Pólya recurrence of random walks, plus a group report on the secretary problem as an absorbing Markov chain.
+- **[Football pass-danger model](https://github.com/rafallex/football-pass-danger-model)** (1RT001) — a gradient-boosting model on StatsBomb event data that scores whether a pass is followed by a shot within ten seconds, used to rank passers in five leagues.
+- **[Neural networks from NumPy to PyTorch](https://github.com/rafallex/mnist-from-scratch-to-resnet)** (1RT720) — a fully connected network in NumPy with backprop written by hand, then PyTorch models up to a residual CNN, on MNIST.
+- **[Classical image analysis in MATLAB](https://github.com/rafallex/classical-image-analysis)** (1MD110) — histogram flattening and Otsu and iterative thresholding written by hand, colour segmentation, a Landsat false-colour composite, and image registration (rigid intensity-based and SIFT feature-based).
 
-## Tools I reach for
+## Tools
 
-**Languages:** Python (daily), SQL, R, MATLAB, Bash
-**Deep learning & computer vision:** PyTorch, Hugging Face Transformers, timm; Vision Transformers, CNNs, transfer learning, knowledge distillation, semi-supervised learning, PEFT / LoRA
-**Also:** scikit-learn, scikit-image, NumPy, SciPy, Pandas; FastAPI, PostgreSQL, 3D Slicer; Gradio; Git, Jupyter, Kaggle; LLM APIs (OpenAI, Gemini)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## Currently
-
-- Research intern at **Furhat Robotics** (Jun – Dec 2026), working on multimodal perception.
-- **M.Sc. thesis at AI Sweden** (Jan – Jun 2027). My thesis, *Closing the Loop: Health-Driven Frame Selection for Self-Supervised Driving Video*, compares fixed frame selection with adaptive selection guided by label-free model health signals on BDD100K driving streams.
-
-## Reach me
-
-- **Email:** rafaeltproenca@gmail.com
-- **LinkedIn:** [linkedin.com/in/rafael-alexandre-proenca](https://linkedin.com/in/rafael-alexandre-proenca)
+- **Deep learning & computer vision:** Vision Transformers, CNNs, transfer learning, knowledge distillation, semi-supervised learning, multi-object tracking (YOLOX, BoT-SORT-ReID)
+- **Statistics:** Gaussian processes, hidden Markov models, changepoint detection, bootstrap, functional data analysis, Markov chains
+- **Also:** SQL, Bash, timm, NumPy, SciPy, Pandas, scikit-image, 3D Slicer, Jupyter, Kaggle, Gemini API
