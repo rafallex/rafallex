@@ -1,6 +1,6 @@
 # Hi, I'm Rafael
 
-M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (Sep 2024 – Jun 2027), building on a B.Sc. in **Data Science** from NOVA IMS (Lisbon) and an Erasmus semester at Lund University. I work on **computer vision and deep learning**. I'm currently a research intern at **Furhat Robotics** (Stockholm) on multimodal perception. Portuguese, based in Stockholm.
+M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (Sep 2024 – Jun 2027), building on a B.Sc. in **Data Science** from NOVA IMS (Lisbon) and an Erasmus semester at Lund University. I work on **computer vision and deep learning**. My research experience includes multimodal perception at **Furhat Robotics** (Stockholm). My M.Sc. thesis at **AI Sweden** focuses on self-supervised learning from driving video. Portuguese, based in Stockholm.
 
 ## What I've been working on
 
@@ -32,7 +32,8 @@ M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (
 
 ## Currently
 
-Research intern at **Furhat Robotics** (Jun – Dec 2026). Master's thesis in spring 2027.
+- Research intern at **Furhat Robotics** (Jun – Dec 2026), working on multimodal perception.
+- **M.Sc. thesis at AI Sweden** (Jan – Jun 2027). My thesis, *Closing the Loop: Health-Driven Frame Selection for Self-Supervised Driving Video*, compares fixed frame selection with adaptive selection guided by label-free model health signals on BDD100K driving streams.
 
 ## Reach me
 
