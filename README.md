@@ -4,7 +4,6 @@ M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rafael--alexandre--proenca-0A66C2?style=flat)](https://linkedin.com/in/rafael-alexandre-proenca)
 [![Website](https://img.shields.io/badge/Website-rafallex.github.io-222222?style=flat)](https://rafallex.github.io/)
-[![Email](https://img.shields.io/badge/Email-rafaeltproenca%40gmail.com-555555?style=flat&logo=gmail&logoColor=white)](mailto:rafaeltproenca@gmail.com)
 
 ## Research
 
@@ -13,21 +12,26 @@ M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (
 
 ## Selected projects
 
-- **[Multimodal cancer-cell classification](https://github.com/rafallex/multimodal-microscopy-distillation)** — course project (1MD042). Classifying oral cells as malignant or benign from paired brightfield and fluorescence microscopy, in a Kaggle competition where the test patients never appear in training. I used a dual-branch EfficientNet-B0 with AdaBN. What worked best was adding the unlabelled test cells to training, first as hard pseudo-labels and then as soft targets from a teacher model. The repo has a LaTeX write-up and a log of every version, including the ones that did not work.
-- **[Emotion-aware Furhat tutor](https://github.com/rafallex/furhat-emotion-tutor)** — group project (1MD032). A Furhat robot acts as a study tutor and adapts its tone and gestures to the student's facial expression. My part was the vision side. I fine-tuned a ViT-Base on RAF-DB for four emotion classes, first training only the classification head and then the whole network, and built the FastAPI service that connects the emotion model to the robot's Gemini dialogue.
-- **[Furhat robot for student wellbeing check-ins](https://github.com/rafallex/HRI_Furhat)** — group HRI study (1MD043). We tested whether students perceive an empathetic robot differently from a neutral one during a short wellbeing check-in (between-subjects, 23 students, RoPE and Godspeed scales). I helped with the experimental design, the analysis and the report, and added a Gemini backend to the robot's dialogue system.
-- **Radiology reference-segmentation tool** — team project (1MD036, ongoing) for the Radiological Image Analysis group at Uppsala University. I'm building the front end, a 3D Slicer module where users load images, run the project's segmentation models and correct the proposals. It talks to the team's FastAPI backend (private team repository).
+- **[Multimodal cancer-cell classification](https://github.com/rafallex/multimodal-microscopy-distillation)** — course project. Classifying oral cells as malignant or benign from paired brightfield and fluorescence microscopy, in a Kaggle competition where the test patients never appear in training. I used a dual-branch EfficientNet-B0 with AdaBN. What worked best was adding the unlabelled test cells to training, first as hard pseudo-labels and then as soft targets from a teacher model. The repo has a LaTeX write-up and a log of every version, including the ones that did not work.
+- **[Emotion-aware Furhat tutor](https://github.com/rafallex/furhat-emotion-tutor)** — group project. A Furhat robot acts as a study tutor and adapts its tone and gestures to the student's facial expression. My part was the vision side. I fine-tuned a ViT-Base on RAF-DB for four emotion classes, first training only the classification head and then the whole network, and built the FastAPI service that connects the emotion model to the robot's Gemini dialogue.
+- **[Furhat robot for student wellbeing check-ins](https://github.com/rafallex/HRI_Furhat)** — group HRI study. We tested whether students perceive an empathetic robot differently from a neutral one during a short wellbeing check-in (between-subjects, 23 students, RoPE and Godspeed scales). I helped with the experimental design, the analysis and the report, and added a Gemini backend to the robot's dialogue system.
+- **Radiology reference-segmentation tool** — team project (ongoing) for the Radiological Image Analysis group at Uppsala University. I'm building the front end, a 3D Slicer module where users load images, run the project's segmentation models and correct the proposals. It talks to the team's FastAPI backend (private team repository).
 
 ## Other course projects
 
-- **[Time-to-detection of antibiotic effect](https://github.com/rafallex/bacterial-growth-detection)** (1MD048) — compared Gaussian processes, changepoint detection, bootstrap, hidden Markov models and functional data analysis for how soon antibiotic-treated bacteria can be told apart from untreated ones in microfluidic time-lapse data.
-- **[Markov processes, checked by simulation](https://github.com/rafallex/markov-processes-simulations)** (1MS012) — notebooks comparing simulations with theory for the mixing time of a card shuffle and Pólya recurrence of random walks, plus a group report on the secretary problem as an absorbing Markov chain.
-- **[Football pass-danger model](https://github.com/rafallex/football-pass-danger-model)** (1RT001) — a gradient-boosting model on StatsBomb event data that scores whether a pass is followed by a shot within ten seconds, used to rank passers in five leagues.
-- **[Neural networks from NumPy to PyTorch](https://github.com/rafallex/mnist-from-scratch-to-resnet)** (1RT720) — a fully connected network in NumPy with backprop written by hand, then PyTorch models up to a residual CNN, on MNIST.
-- **[Classical image analysis in MATLAB](https://github.com/rafallex/classical-image-analysis)** (1MD110) — histogram flattening and Otsu and iterative thresholding written by hand, colour segmentation, a Landsat false-colour composite, and image registration (rigid intensity-based and SIFT feature-based).
-- **[Mushroom-ID chatbot](https://github.com/rafallex/mushroom-id-chatbot)** (1RT730) — a multimodal chatbot that takes a mushroom photo, extracts a strict-JSON description of its visible features and answers follow-up questions, while refusing foraging and edibility advice. It runs on Gemini, or on Llama 3.1 with BLIP image captions through Hugging Face.
-- **[LLM trustworthiness evaluation](https://github.com/rafallex/llm-trustworthiness-eval)** (1RT730) — tested gemma-2b-it for fairness, stereotype agreement and toxicity on DecodingTrust prompts. A debiasing prompt lowered accuracy on the fairness task from 59% to 50%, because the model then answered "yes" to every prompt.
-- **[Greek mythology chatbot](https://github.com/rafallex/greek-mythology-chatbot)** (1RT730, team of three) — LoRA fine-tuning of Qwen3-0.6B on scraped Theoi and Wikipedia articles, with off-topic examples mixed in to limit forgetting, and a Gradio UI that compares the base and fine-tuned models side by side.
+<details>
+<summary>Eight more course projects: statistics, classical image analysis, LLMs and more</summary>
+
+- **[Time-to-detection of antibiotic effect](https://github.com/rafallex/bacterial-growth-detection)** — compared Gaussian processes, changepoint detection, bootstrap, hidden Markov models and functional data analysis for how soon antibiotic-treated bacteria can be told apart from untreated ones in microfluidic time-lapse data.
+- **[Markov processes, checked by simulation](https://github.com/rafallex/markov-processes-simulations)** — notebooks comparing simulations with theory for the mixing time of a card shuffle and Pólya recurrence of random walks, plus a group report on the secretary problem as an absorbing Markov chain.
+- **[Football pass-danger model](https://github.com/rafallex/football-pass-danger-model)** — a gradient-boosting model on StatsBomb event data that scores whether a pass is followed by a shot within ten seconds, used to rank passers in five leagues.
+- **[Neural networks from NumPy to PyTorch](https://github.com/rafallex/mnist-from-scratch-to-resnet)** — a fully connected network in NumPy with backprop written by hand, then PyTorch models up to a residual CNN, on MNIST.
+- **[Classical image analysis in MATLAB](https://github.com/rafallex/classical-image-analysis)** — histogram flattening and Otsu and iterative thresholding written by hand, colour segmentation, a Landsat false-colour composite, and image registration (rigid intensity-based and SIFT feature-based).
+- **[Mushroom-ID chatbot](https://github.com/rafallex/mushroom-id-chatbot)** — a multimodal chatbot that takes a mushroom photo, extracts a strict-JSON description of its visible features and answers follow-up questions, while refusing foraging and edibility advice. It runs on Gemini, or on Llama 3.1 with BLIP image captions through Hugging Face.
+- **[LLM trustworthiness evaluation](https://github.com/rafallex/llm-trustworthiness-eval)** — tested gemma-2b-it for fairness, stereotype agreement and toxicity on DecodingTrust prompts. A debiasing prompt lowered accuracy on the fairness task from 59% to 50%, because the model then answered "yes" to every prompt.
+- **[Greek mythology chatbot](https://github.com/rafallex/greek-mythology-chatbot)** (team of three) — LoRA fine-tuning of Qwen3-0.6B on scraped Theoi and Wikipedia articles, with off-topic examples mixed in to limit forgetting, and a Gradio UI that compares the base and fine-tuned models side by side.
+
+</details>
 
 ## Side projects
 
