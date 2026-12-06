@@ -3,6 +3,7 @@
 M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (Sep 2024 – Jun 2027), building on a B.Sc. in **Data Science** from NOVA IMS (Lisbon) and an Erasmus semester at Lund University. I work on **computer vision and deep learning**. Portuguese, based in Stockholm.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rafael--alexandre--proenca-0A66C2?style=flat)](https://linkedin.com/in/rafael-alexandre-proenca)
+[![Website](https://img.shields.io/badge/Website-rafallex.github.io-222222?style=flat)](https://rafallex.github.io/)
 [![Email](https://img.shields.io/badge/Email-rafaeltproenca%40gmail.com-555555?style=flat&logo=gmail&logoColor=white)](mailto:rafaeltproenca@gmail.com)
 
 ## Research
@@ -24,6 +25,15 @@ M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (
 - **[Football pass-danger model](https://github.com/rafallex/football-pass-danger-model)** (1RT001) — a gradient-boosting model on StatsBomb event data that scores whether a pass is followed by a shot within ten seconds, used to rank passers in five leagues.
 - **[Neural networks from NumPy to PyTorch](https://github.com/rafallex/mnist-from-scratch-to-resnet)** (1RT720) — a fully connected network in NumPy with backprop written by hand, then PyTorch models up to a residual CNN, on MNIST.
 - **[Classical image analysis in MATLAB](https://github.com/rafallex/classical-image-analysis)** (1MD110) — histogram flattening and Otsu and iterative thresholding written by hand, colour segmentation, a Landsat false-colour composite, and image registration (rigid intensity-based and SIFT feature-based).
+- **[Mushroom-ID chatbot](https://github.com/rafallex/mushroom-id-chatbot)** (1RT730) — a multimodal chatbot that takes a mushroom photo, extracts a strict-JSON description of its visible features and answers follow-up questions, while refusing foraging and edibility advice. It runs on Gemini, or on Llama 3.1 with BLIP image captions through Hugging Face.
+- **[LLM trustworthiness evaluation](https://github.com/rafallex/llm-trustworthiness-eval)** (1RT730) — tested gemma-2b-it for fairness, stereotype agreement and toxicity on DecodingTrust prompts. A debiasing prompt lowered accuracy on the fairness task from 59% to 50%, because the model then answered "yes" to every prompt.
+- **[Greek mythology chatbot](https://github.com/rafallex/greek-mythology-chatbot)** (1RT730, team of three) — LoRA fine-tuning of Qwen3-0.6B on scraped Theoi and Wikipedia articles, with off-topic examples mixed in to limit forgetting, and a Gradio UI that compares the base and fine-tuned models side by side.
+
+## Side projects
+
+- **[Aang on Furhat](https://github.com/rafallex/aang-furhat)** — a talking Aang character on a Furhat robot, driven live from Python over the Realtime API. It holds hands-free conversations through an LLM, wears a custom face, and enters the "Avatar State" on its own when the conversation turns serious: a face swap, LED glow, head rise and a pitched-down voice.
+- **[Jules on Furhat: a content-safety red team](https://github.com/rafallex/jules-furhat-redteam)** — a Pulp Fiction character built in Furhat AI Creator. A "no profanity" persona controls what the model writes but not what it quotes, so text fetched through an action was spoken unfiltered. The fix is a server-side proxy that cleans fetched text before the character receives it.
+- **[Credit data lookup service](https://github.com/rafallex/credit-data-lookup-service)** — a backend take-home: a Node/Express service that calls three upstream endpoints in parallel, merges them into one response and caches it in SQLite, with Jest unit tests.
 
 ## Tools
 
