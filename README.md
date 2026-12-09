@@ -29,7 +29,7 @@ M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (
 - **[Neural networks from NumPy to PyTorch](https://github.com/rafallex/mnist-from-scratch-to-resnet)**: hand-written backprop in NumPy, then PyTorch up to a residual CNN on MNIST.
 - **[Classical image analysis in MATLAB](https://github.com/rafallex/classical-image-analysis)**: thresholding, histogram flattening, Landsat composites, and rigid and SIFT-based image registration.
 - **[Markov processes, checked by simulation](https://github.com/rafallex/markov-processes-simulations)**: mixing times, Pólya recurrence, and the secretary problem as an absorbing Markov chain.
-- **[LLM trustworthiness evaluation](https://github.com/rafallex/llm-trustworthiness-eval)**: gemma-2b-it on DecodingTrust prompts. A debiasing prompt lowered fairness accuracy from 59% to 50% because the model started answering "yes" to everything.
+- **[LLM trustworthiness evaluation](https://github.com/rafallex/llm-trustworthiness-eval)**: gemma-2b-it on DecodingTrust prompts. A debiasing prompt made fairness worse, because the model started answering "yes" to everything.
 - **[Mushroom-ID chatbot](https://github.com/rafallex/mushroom-id-chatbot)**: photo and text in, a strict-JSON description and answers out, with a guard that refuses foraging advice.
 - **[Greek mythology chatbot](https://github.com/rafallex/greek-mythology-chatbot)** (team of three): LoRA fine-tuning of Qwen3-0.6B, compared side by side with the base model in Gradio.
 
