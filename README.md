@@ -12,7 +12,7 @@ M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (
 
 ## Selected projects
 
-- **[Multimodal cancer-cell classification](https://github.com/rafallex/multimodal-microscopy-distillation)**: malignant vs. benign oral cells from paired brightfield and fluorescence microscopy, in a Kaggle competition where test patients never appear in training. A dual-branch EfficientNet-B0 with AdaBN, then hard pseudo-labels and soft-target distillation on the unlabelled test cells, raised public AUC from **0.7455 to 0.8236** (mean of three seeds). The repo logs every version, including the ones that failed.
+- **[Multimodal cancer-cell classification](https://github.com/rafallex/multimodal-microscopy-distillation)**: malignant vs. benign oral cells from paired brightfield and fluorescence microscopy, in a Kaggle competition where test patients never appear in training. A dual-branch EfficientNet-B0 with AdaBN, then hard pseudo-labels and soft-target distillation on the unlabelled test cells, raised public AUC from **0.7455 to 0.8236** (mean of three seeds; 0.8202 on the private leaderboard). The repo logs every version, including the ones that failed.
 - **[Emotion-aware Furhat tutor](https://github.com/rafallex/furhat-emotion-tutor)** (group project): a Furhat robot tutor that adapts to the student's facial expression. My part was the vision side. I fine-tuned a ViT-Base on four-class RAF-DB, where training the head first and then the full network raised test accuracy from **0.76 to 0.96**, and built the FastAPI service that feeds the emotion to the robot's dialogue.
 - **[Furhat wellbeing check-ins](https://github.com/rafallex/HRI_Furhat)** (group HRI study): do students perceive an empathetic robot differently from a neutral one? A between-subjects study with 23 students, using the RoPE and Godspeed scales. I worked on the design, the analysis and the report, and added a Gemini backend.
 - **[Football pass-danger model](https://github.com/rafallex/football-pass-danger-model)**: gradient boosting on StatsBomb event data that scores each pass by the chance of a shot within ten seconds, used to rank passers in five leagues.
@@ -32,7 +32,6 @@ M.Sc. student in **Image Analysis and Machine Learning** at Uppsala University (
 - **[LLM trustworthiness evaluation](https://github.com/rafallex/llm-trustworthiness-eval)**: gemma-2b-it on DecodingTrust prompts. A debiasing prompt lowered fairness accuracy from 59% to 50% because the model started answering "yes" to everything.
 - **[Mushroom-ID chatbot](https://github.com/rafallex/mushroom-id-chatbot)**: photo and text in, a strict-JSON description and answers out, with a guard that refuses foraging advice.
 - **[Greek mythology chatbot](https://github.com/rafallex/greek-mythology-chatbot)** (team of three): LoRA fine-tuning of Qwen3-0.6B, compared side by side with the base model in Gradio.
-- **[Credit data lookup service](https://github.com/rafallex/credit-data-lookup-service)**: a Node/Express service that merges three upstream APIs, with SQLite caching and Jest tests.
 
 </details>
 
